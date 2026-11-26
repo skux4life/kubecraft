@@ -1,0 +1,13 @@
+name: mixed
+
+topology:
+  nodes:
+    router:
+      kind: nokia_srlinux
+      image: ghcr.io/nokia/srlinux:24.10.1
+    host1:
+      kind: linux
+      image: alpine:latest
+
+  links:
+    - endpoints: ["router:e1-1", "host1:eth1"]
